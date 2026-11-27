@@ -1,0 +1,8 @@
+// Config local, incluida al final de config.kdl (despues de los archivos de DMS).
+// Sirve para sobrescribir lo que DMS genera en dms/*.kdl.
+
+input {
+    // Sin max-scroll-amount: enfoca siempre la ventana bajo el mouse,
+    // aunque eso desplace la vista. DMS genera 0% en dms/input.kdl.
+    focus-follows-mouse
+}
