@@ -6,6 +6,4 @@
 cursor {
     xcursor-theme "capitaine-cursors"
     xcursor-size 12
-    hide-when-typing
-    hide-after-inactive-ms 5000
 }

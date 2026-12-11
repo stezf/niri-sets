@@ -14,7 +14,7 @@ layout {
 }
 
 window-rule {
-    geometry-corner-radius 16
+    geometry-corner-radius 18
     clip-to-geometry true
     tiled-state true
     draw-border-with-background false
@@ -22,7 +22,7 @@ window-rule {
 
 blur {
     passes 3
-    offset 6.4
+    offset 1.1
 }
 
 layer-rule {
